@@ -1,0 +1,9 @@
+.git
+.github
+.assetsignore
+cloudflare
+node_modules
+wrangler.jsonc
+vercel.json
+README.md
+beta-invitation-email-template.txt

@@ -235,7 +235,7 @@ details p{margin:0 0 18px;color:#5d4752}
 .glitter{position:absolute;inset:0;background:url("img/sparkles.svg") 0 0/400px 400px repeat;opacity:.9;pointer-events:none}
 .hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;background:radial-gradient(circle at 18px 0,transparent 17px,var(--paper) 18px) 0 0/36px 22px repeat-x}
 .tiara-top{position:absolute;left:50%;top:-58px;width:62%;transform:translateX(-50%) rotate(-3deg);border-radius:0;filter:drop-shadow(0 8px 10px rgba(110,31,67,.25))}
-.phone-front{top:9%}
+.phone-front{top:4%}
 .pin{width:68px;height:68px;border-radius:50%;rotate:0deg;display:grid;place-items:center;color:var(--wine);background:radial-gradient(circle at 35% 30%,#fff,#fbe7ee);border:2px solid var(--gold);box-shadow:0 0 0 5px #fff,0 0 0 6.5px rgba(201,162,75,.55),0 12px 22px -12px rgba(110,31,67,.6)}
 .pin:after{display:none}
 .pin svg{width:34px;height:34px}
@@ -245,16 +245,16 @@ details p{margin:0 0 18px;color:#5d4752}
 .roles li:before{content:"\2661";margin-right:7px;color:var(--rose);font-weight:700}
 .pearls{position:relative;height:56px;display:grid;place-items:center;background:var(--paper)}
 .pearls:before{content:"";position:absolute;left:6%;right:6%;top:50%;height:12px;margin-top:-6px;background:radial-gradient(circle at 6px 6px,#fff 0 2.2px,#f3e3e9 3.8px,#d8bfc9 5px,transparent 5.6px) 0 0/16px 12px repeat-x;-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
-.pearls img{position:relative;width:96px;height:auto;filter:drop-shadow(0 6px 8px rgba(110,31,67,.25))}
+.pearls img{position:relative;width:84px;height:auto;padding:0 10px;background:var(--paper)}
 .around{background:url("img/sparkles.svg") 0 0/400px 400px repeat,linear-gradient(180deg,var(--blush2),var(--ivory))}
 .beta{position:relative;background:url("img/sparkles.svg") 200px 120px/400px 400px repeat,radial-gradient(ellipse 60% 70% at 85% 10%,#8a2f59,transparent 70%),var(--wine)}
 .beta:before{content:"";position:absolute;left:0;right:0;top:-1px;height:22px;background:radial-gradient(circle at 18px 22px,transparent 17px,#fdf3f6 18px) 0 0/36px 22px repeat-x}
 .beta-grid{position:relative}
-.form-card{position:relative;padding-top:clamp(56px,6vw,70px)}
-.card-tiara{position:absolute;left:50%;top:-44px;width:150px;transform:translateX(-50%);filter:drop-shadow(0 8px 10px rgba(110,31,67,.22))}
+.form-card{position:relative}
+.card-tiara{display:block;width:150px;height:auto;margin:0 auto 6px}
 .form-card h2{text-align:center}
 .form-card .intro{text-align:center}
-.approved-bow{width:110px;height:auto;margin:0 auto 6px;filter:drop-shadow(0 6px 8px rgba(110,31,67,.22))}
+.approved-bow{width:84px;height:auto;margin:0 auto 10px}
 .approved,.faq{background-image:url("img/sparkles.svg"),radial-gradient(ellipse 60% 90% at 50% 0%,#fbf0de,transparent 70%);background-size:400px 400px,auto;background-color:var(--paper)}
 .faq{background-image:url("img/sparkles.svg"),linear-gradient(180deg,var(--ivory),var(--blush2))}
 .btn-wine:after,.submit:after{content:"\2726";margin-left:10px;font-size:.8em;color:var(--gold2)}
@@ -311,7 +311,7 @@ details p{margin:0 0 18px;color:#5d4752}
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="phone phone-back"><img src="img/app-journey.webp" alt="" width="664" height="1334"></div>
-        <div class="phone phone-front"><img class="tiara-top" src="img/tiara.svg" alt="" width="260" height="130"><img src="img/app-home.webp" alt="" width="664" height="1150"></div>
+        <div class="phone phone-front"><img src="img/app-home.webp" alt="" width="664" height="1150"></div>
         <div class="sash"><span>Private Beta</span></div>
       </div>
     </div>
@@ -334,7 +334,7 @@ details p{margin:0 0 18px;color:#5d4752}
     </div>
   </section>
 
-  <div class="pearls" aria-hidden="true"><img src="img/bow.svg" alt="" width="120" height="70"></div>
+  <div class="pearls" aria-hidden="true"><img src="img/bow-line.svg" alt="" width="120" height="64"></div>
   <section class="around" aria-labelledby="around-title">
     <div class="wrap around-grid">
       <div>
@@ -391,7 +391,7 @@ details p{margin:0 0 18px;color:#5d4752}
         </ol>
       </aside>
     <section class="form-card">
-      <img class="card-tiara" src="img/tiara.svg" alt="" width="260" height="130">
+      <img class="card-tiara" src="img/tiara-line.svg" alt="" width="200" height="80">
       <h2>Apply to Join</h2>
       <p class="intro">Use the Google account email that you will use to install Pageant Atlas from Google Play.</p>
       <form id="betaForm" novalidate>
@@ -428,7 +428,7 @@ details p{margin:0 0 18px;color:#5d4752}
 
   <section class="approved" id="approved" aria-labelledby="approved-title">
     <div class="wrap approved-inner">
-      <img class="approved-bow" src="img/bow.svg" alt="" width="120" height="70">
+      <img class="approved-bow" src="img/bow-line.svg" alt="" width="120" height="64">
       <p class="kicker">Already approved?</p>
       <h2 id="approved-title">Welcome to the private beta.</h2>
       <p>Use the same Google account email that Pageant Atlas approved for testing. First join the closed test, then install or update the app from Google Play.</p>
@@ -440,7 +440,7 @@ details p{margin:0 0 18px;color:#5d4752}
     </div>
   </section>
 
-  <div class="pearls" aria-hidden="true"><img src="img/bow.svg" alt="" width="120" height="70"></div>
+  <div class="pearls" aria-hidden="true"><img src="img/bow-line.svg" alt="" width="120" height="64"></div>
   <section class="trust" aria-labelledby="trust-title">
     <div class="wrap trust-grid">
       <div>

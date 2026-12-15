@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="img/logo.webp" type="image/webp">
 <link rel="canonical" href="https://pageantatlas.com/">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -225,6 +226,51 @@ details p{margin:0 0 18px;color:#5d4752}
   .brand img{width:34px;height:34px}
   .nav-links .nav-cta{min-height:40px;padding:0 14px;font-size:.88rem;white-space:nowrap}
 }
+
+/* ===== Princess layer ===== */
+@font-face{font-family:"Pinyon Script";src:url("fonts/pinyon-script.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.kicker{font-family:"Pinyon Script",var(--display);font-style:normal;font-weight:400;font-size:1.9rem;line-height:1.1;color:#b8892f;letter-spacing:0}
+.beta .kicker{color:var(--gold2)}
+.mini{font-family:"Pinyon Script",var(--display);font-size:1.7rem;font-weight:400;letter-spacing:0;color:var(--gold2)}
+.glitter{position:absolute;inset:0;background:url("img/sparkles.svg") 0 0/400px 400px repeat;opacity:.9;pointer-events:none}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;background:radial-gradient(circle at 18px 0,transparent 17px,var(--paper) 18px) 0 0/36px 22px repeat-x}
+.tiara-top{position:absolute;left:50%;top:-58px;width:62%;transform:translateX(-50%) rotate(-3deg);border-radius:0;filter:drop-shadow(0 8px 10px rgba(110,31,67,.25))}
+.phone-front{top:9%}
+.pin{width:68px;height:68px;border-radius:50%;rotate:0deg;display:grid;place-items:center;color:var(--wine);background:radial-gradient(circle at 35% 30%,#fff,#fbe7ee);border:2px solid var(--gold);box-shadow:0 0 0 5px #fff,0 0 0 6.5px rgba(201,162,75,.55),0 12px 22px -12px rgba(110,31,67,.6)}
+.pin:after{display:none}
+.pin svg{width:34px;height:34px}
+.route:before{top:33px}
+.route li{padding-top:96px}
+.route .crown .pin{background:radial-gradient(circle at 35% 30%,#fff6dc,#ecd08a);color:#7a2348}
+.roles li:before{content:"\2661";margin-right:7px;color:var(--rose);font-weight:700}
+.pearls{position:relative;height:56px;display:grid;place-items:center;background:var(--paper)}
+.pearls:before{content:"";position:absolute;left:6%;right:6%;top:50%;height:12px;margin-top:-6px;background:radial-gradient(circle at 6px 6px,#fff 0 2.2px,#f3e3e9 3.8px,#d8bfc9 5px,transparent 5.6px) 0 0/16px 12px repeat-x;-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.pearls img{position:relative;width:96px;height:auto;filter:drop-shadow(0 6px 8px rgba(110,31,67,.25))}
+.around{background:url("img/sparkles.svg") 0 0/400px 400px repeat,linear-gradient(180deg,var(--blush2),var(--ivory))}
+.beta{position:relative;background:url("img/sparkles.svg") 200px 120px/400px 400px repeat,radial-gradient(ellipse 60% 70% at 85% 10%,#8a2f59,transparent 70%),var(--wine)}
+.beta:before{content:"";position:absolute;left:0;right:0;top:-1px;height:22px;background:radial-gradient(circle at 18px 22px,transparent 17px,#fdf3f6 18px) 0 0/36px 22px repeat-x}
+.beta-grid{position:relative}
+.form-card{position:relative;padding-top:clamp(56px,6vw,70px)}
+.card-tiara{position:absolute;left:50%;top:-44px;width:150px;transform:translateX(-50%);filter:drop-shadow(0 8px 10px rgba(110,31,67,.22))}
+.form-card h2{text-align:center}
+.form-card .intro{text-align:center}
+.approved-bow{width:110px;height:auto;margin:0 auto 6px;filter:drop-shadow(0 6px 8px rgba(110,31,67,.22))}
+.approved,.faq{background-image:url("img/sparkles.svg"),radial-gradient(ellipse 60% 90% at 50% 0%,#fbf0de,transparent 70%);background-size:400px 400px,auto;background-color:var(--paper)}
+.faq{background-image:url("img/sparkles.svg"),linear-gradient(180deg,var(--ivory),var(--blush2))}
+.btn-wine:after,.submit:after{content:"\2726";margin-left:10px;font-size:.8em;color:var(--gold2)}
+.footer{position:relative}
+.footer:before{content:"";position:absolute;left:0;right:0;top:-21px;height:22px;background:radial-gradient(circle at 18px 0,var(--wine2) 17px,transparent 18px) 0 0/36px 22px repeat-x;rotate:180deg}
+@media (max-width:980px){
+  .route:before{top:10px;left:33px}
+  .route li{padding:0 0 0 96px;min-height:70px}
+  .tiara-top{top:-46px}
+}
+@media (max-width:600px){
+  .kicker{font-size:1.65rem}
+  .route li{padding-left:88px}
+  .pin{width:60px;height:60px}.pin svg{width:30px;height:30px}
+  .route:before{left:29px}
+}
 </style>
 </head>
 <body>
@@ -247,6 +293,7 @@ details p{margin:0 0 18px;color:#5d4752}
 
 <main id="top">
   <section class="hero">
+    <div class="glitter" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="kicker">A private beta for the pageant world</p>
@@ -264,7 +311,7 @@ details p{margin:0 0 18px;color:#5d4752}
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="phone phone-back"><img src="img/app-journey.webp" alt="" width="664" height="1334"></div>
-        <div class="phone phone-front"><img src="img/app-home.webp" alt="" width="664" height="1150"></div>
+        <div class="phone phone-front"><img class="tiara-top" src="img/tiara.svg" alt="" width="260" height="130"><img src="img/app-home.webp" alt="" width="664" height="1150"></div>
         <div class="sash"><span>Private Beta</span></div>
       </div>
     </div>
@@ -278,15 +325,16 @@ details p{margin:0 0 18px;color:#5d4752}
         <p>Every season follows the same route. Pageant Atlas keeps each stop in one place.</p>
       </div>
       <ol class="route">
-        <li><span class="pin" aria-hidden="true"></span><h3>Discover</h3><p>Find pageants by location, date, division and system as coverage grows, and save the searches you come back to.</p></li>
-        <li><span class="pin" aria-hidden="true"></span><h3>Plan</h3><p>Checklists, deadlines and a calendar for every event, so nothing slips the week before you compete.</p></li>
-        <li><span class="pin" aria-hidden="true"></span><h3>Prepare</h3><p>Wardrobe, journal, notes and your binder, with the details for each look and each event kept together.</p></li>
-        <li><span class="pin" aria-hidden="true"></span><h3>Practice</h3><p>Interview and speaking tools in the Speech Studio, built around what pageant stages actually ask of you.</p></li>
-        <li class="crown"><span class="pin" aria-hidden="true"></span><h3>Compete</h3><p>Results, scorecards and earned titles in one record of your journey, season after season.</p></li>
+        <li><span class="pin" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M16 7 L18.6 16 L16 25 L13.4 16 Z" fill="currentColor"/><circle cx="16" cy="16" r="1.6" fill="#fff" stroke="none"/></svg></span><h3>Discover</h3><p>Find pageants by location, date, division and system as coverage grows, and save the searches you come back to.</p></li>
+        <li><span class="pin" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="20" height="18" rx="3"/><path d="M6 13h20M11 5v5M21 5v5"/><path d="M16 23 C13 20.5 11.8 19.4 11.8 17.8 C11.8 16 14 15.2 16 17.2 C18 15.2 20.2 16 20.2 17.8 C20.2 19.4 19 20.5 16 23 Z" fill="currentColor"/></svg></span><h3>Plan</h3><p>Checklists, deadlines and a calendar for every event, so nothing slips the week before you compete.</p></li>
+        <li><span class="pin" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 5.2 A1.8 1.8 0 1 1 16 8.2 V9.4"/><path d="M8 13 L16 9.4 L24 13"/><path d="M13 12 H19 L18.4 16.5 L24.5 28 H7.5 L13.6 16.5 Z" fill="currentColor" fill-opacity=".18"/><path d="M13.6 16.5 H18.4"/></svg></span><h3>Prepare</h3><p>Wardrobe, journal, notes and your binder, with the details for each look and each event kept together.</p></li>
+        <li><span class="pin" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="4" width="8" height="14" rx="4" fill="currentColor" fill-opacity=".18"/><path d="M8 15 A8 8 0 0 0 24 15M16 23v5M11 28h10"/></svg></span><h3>Practice</h3><p>Interview and speaking tools in the Speech Studio, built around what pageant stages actually ask of you.</p></li>
+        <li class="crown"><span class="pin" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 24 L7 11 L12 17 L16 8 L20 17 L25 11 L27 24 Z" fill="currentColor" fill-opacity=".22"/><path d="M6 27.5h20"/><circle cx="16" cy="6.5" r="1.6" fill="currentColor"/><circle cx="7" cy="9.5" r="1.3" fill="currentColor"/><circle cx="25" cy="9.5" r="1.3" fill="currentColor"/></svg></span><h3>Compete</h3><p>Results, scorecards and earned titles in one record of your journey, season after season.</p></li>
       </ol>
     </div>
   </section>
 
+  <div class="pearls" aria-hidden="true"><img src="img/bow.svg" alt="" width="120" height="70"></div>
   <section class="around" aria-labelledby="around-title">
     <div class="wrap around-grid">
       <div>
@@ -343,6 +391,7 @@ details p{margin:0 0 18px;color:#5d4752}
         </ol>
       </aside>
     <section class="form-card">
+      <img class="card-tiara" src="img/tiara.svg" alt="" width="260" height="130">
       <h2>Apply to Join</h2>
       <p class="intro">Use the Google account email that you will use to install Pageant Atlas from Google Play.</p>
       <form id="betaForm" novalidate>
@@ -379,6 +428,7 @@ details p{margin:0 0 18px;color:#5d4752}
 
   <section class="approved" id="approved" aria-labelledby="approved-title">
     <div class="wrap approved-inner">
+      <img class="approved-bow" src="img/bow.svg" alt="" width="120" height="70">
       <p class="kicker">Already approved?</p>
       <h2 id="approved-title">Welcome to the private beta.</h2>
       <p>Use the same Google account email that Pageant Atlas approved for testing. First join the closed test, then install or update the app from Google Play.</p>
@@ -390,6 +440,7 @@ details p{margin:0 0 18px;color:#5d4752}
     </div>
   </section>
 
+  <div class="pearls" aria-hidden="true"><img src="img/bow.svg" alt="" width="120" height="70"></div>
   <section class="trust" aria-labelledby="trust-title">
     <div class="wrap trust-grid">
       <div>

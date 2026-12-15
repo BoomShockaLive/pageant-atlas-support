@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pageant Atlas — Proposed Terms of Use</title>
+  <meta name="description" content="Proposed Pageant Atlas Terms of Use for review. Not in effect.">
+  <meta name="robots" content="noindex,nofollow">
+  <style>
+:root{
+  --ivory:#fffaf5;--paper:#fffdf9;--paper2:#fff8f5;--blush:#f8dde3;--blush2:#f2c8d2;
+  --plum:#6f2447;--plum2:#4a2335;--muted:#7d6b73;--gold:#c99a43;--gold2:#e8cf99;
+  --line:#eadbdc;--success:#2f7657;--danger:#9b3d4d;--shadow:0 22px 60px rgba(74,35,53,.10);
+  --shadow-sm:0 9px 28px rgba(74,35,53,.07);--radius:24px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--ivory)}
+body{
+  margin:0;color:var(--plum2);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.68;background:
+    radial-gradient(circle at 4% 0%,rgba(248,221,227,.82),transparent 28rem),
+    radial-gradient(circle at 96% 12%,rgba(232,207,153,.22),transparent 27rem),
+    linear-gradient(180deg,#fffaf6 0%,#fff 42%,#fffaf7 100%);
+  overflow-x:hidden
+}
+body:before,body:after{content:"";position:fixed;pointer-events:none;z-index:-1;border:1px solid rgba(201,154,67,.18);border-radius:50%}
+body:before{width:540px;height:540px;left:-410px;top:18vh}
+body:after{width:720px;height:720px;right:-555px;top:54vh}
+a{color:var(--plum);text-decoration-thickness:1px;text-underline-offset:3px}
+.wrap{width:min(1040px,calc(100% - 32px));margin-inline:auto}
+.nav-shell{
+  position:sticky;top:0;z-index:40;background:rgba(255,250,245,.88);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(234,219,220,.82)
+}
+.nav{min-height:70px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--plum2);min-width:max-content}
+.brand img{width:43px;height:43px;border-radius:13px;object-fit:cover;box-shadow:0 5px 14px rgba(74,35,53,.10)}
+.brand-copy{display:grid;line-height:1.05}
+.brand-name{font-family:Georgia,"Times New Roman",serif;font-size:1.24rem;color:var(--plum);letter-spacing:.01em}
+.brand-sub{font-size:.68rem;color:var(--muted);font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-top:4px}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:17px}
+.nav-links a{font-size:.84rem;font-weight:780;text-decoration:none;color:#6e5660}
+.nav-links a:hover{color:var(--plum)}
+.nav-button{
+  display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:10px 15px;text-decoration:none!important;
+  font-size:.82rem!important;font-weight:850!important;background:linear-gradient(135deg,#8a3159,var(--plum));color:#fff!important;
+  box-shadow:0 5px 15px rgba(111,36,71,.16)
+}
+.legal-hero{position:relative;padding:64px 0 32px}
+.legal-hero:before{
+  content:"";position:absolute;left:0;right:0;top:0;height:100%;pointer-events:none;
+  background:linear-gradient(126deg,rgba(248,221,227,.48),transparent 35%),radial-gradient(circle at 82% 28%,rgba(232,207,153,.19),transparent 22rem)
+}
+.legal-hero-inner{position:relative;max-width:880px}
+.eyebrow{font-size:.73rem;letter-spacing:.19em;text-transform:uppercase;font-weight:900;color:#9c7330}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif}
+h1{font-size:clamp(2.65rem,6vw,4.8rem);font-weight:500;line-height:.98;letter-spacing:-.03em;color:var(--plum);margin:12px 0 18px}
+.lede{max-width:820px;margin:0;color:var(--muted);font-size:1.06rem}
+.updated{margin-top:15px;color:var(--muted);font-size:.88rem}
+.page-nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
+.page-nav a{
+  text-decoration:none;border:1px solid rgba(201,154,67,.30);background:rgba(255,253,249,.82);border-radius:999px;
+  padding:8px 12px;font-size:.78rem;font-weight:800;color:#705b4d;box-shadow:0 3px 10px rgba(74,35,53,.025)
+}
+main{padding:10px 0 62px}
+.card{
+  position:relative;background:rgba(255,253,249,.94);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(23px,4vw,38px);box-shadow:var(--shadow-sm);margin:18px 0
+}
+.card:before{
+  content:"";position:absolute;left:20px;right:20px;top:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(201,154,67,.34),transparent)
+}
+.card.primary{
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(248,221,227,.55));
+  border-color:rgba(111,36,71,.17);box-shadow:var(--shadow)
+}
+.card h2{font-size:clamp(1.55rem,3vw,2rem);font-weight:500;line-height:1.14;color:var(--plum);margin:0 0 13px}
+.card h3{font-size:1.16rem;font-weight:600;line-height:1.25;color:var(--plum);margin:1.45rem 0 .5rem}
+.card p:first-child{margin-top:0}
+.card p:last-child,.card ul:last-child,.card ol:last-child{margin-bottom:0}
+.card ul,.card ol{padding-left:1.28rem}
+.card li+li{margin-top:.42rem}
+.request,.important,.stop,.note,.privacy-note{
+  margin:18px 0;padding:17px 18px;border-radius:17px;background:rgba(255,255,255,.72);
+  border:1px solid rgba(201,154,67,.24);box-shadow:0 4px 14px rgba(74,35,53,.035)
+}
+.request{border-left:4px solid var(--gold)}
+.important,.privacy-note{border-left:4px solid var(--plum);background:rgba(248,221,227,.34)}
+.stop{border-left:4px solid var(--danger);background:rgba(155,61,77,.055)}
+.note{border-left:4px solid var(--gold)}
+.email,.email-placeholder{
+  display:inline-block;border-radius:999px;padding:7px 11px;background:#fff;border:1px solid var(--line);
+  font-weight:800;overflow-wrap:anywhere
+}
+.muted,.small{color:var(--muted)}
+.small{font-size:.88rem}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.site-footer{border-top:1px solid var(--line);background:rgba(255,250,245,.72);padding:30px 0 38px}
+.footer-grid{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+.footer-brand{display:flex;align-items:center;gap:10px}
+.footer-brand img{width:35px;height:35px;border-radius:10px;object-fit:cover}
+.footer-brand strong{display:block;font-family:Georgia,"Times New Roman",serif;color:var(--plum);font-size:1rem}
+.footer-brand span{display:block;color:var(--muted);font-size:.75rem;margin-top:2px}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+.footer-links a{font-size:.78rem;font-weight:780;text-decoration:none;color:#725e67}
+.copyright{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(234,219,220,.82);color:var(--muted);font-size:.78rem}
+@media(max-width:860px){
+  .nav-links a:not(.nav-button){display:none}
+  .legal-hero{padding-top:48px}
+}
+@media(max-width:620px){
+  .wrap{width:min(100% - 22px,1040px)}
+  .nav{min-height:64px;gap:10px}
+  .brand img{width:39px;height:39px;border-radius:11px}
+  .brand-name{font-size:1.08rem}.brand-sub{display:none}
+  .nav-button{padding:9px 12px!important;font-size:.76rem!important}
+  .legal-hero{padding:42px 0 24px}
+  h1{font-size:clamp(2.35rem,12vw,3.3rem)}
+  .lede{font-size:1rem}
+  .card{border-radius:20px;padding:21px 18px}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-links{justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== December 2026 refresh (shared type) ===== */
+@font-face{font-family:"Bodoni Moda";src:url("fonts/bodoni-moda.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url("fonts/bodoni-moda-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+h1,h2,.brand-name,.footer-title{font-family:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;font-weight:600;letter-spacing:-.01em;color:#6f2447}
+.eyebrow{letter-spacing:.08em;text-transform:none;font-size:.95rem;font-weight:700;color:#a5762c;font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic}
+.btn,.button{border-radius:999px}
+
+/* Dec 2026 makeover: shared body type */
+@font-face{font-family:"Jost";src:url("fonts/jost.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+body{font-family:"Jost",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+</style>
+<style>.card{scroll-margin-top:90px}.skip-link{position:absolute;left:12px;top:-80px;z-index:100;background:#fff;padding:12px;color:#4a2335}.skip-link:focus{top:8px}.page-nav a:focus-visible,.footer-links a:focus-visible,.nav a:focus-visible{outline:2px solid #6f2447;outline-offset:3px}</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to terms</a>
+  <div class="nav-shell">
+  <nav class="nav wrap" aria-label="Pageant Atlas support navigation">
+    <a class="brand" href="beta.html" aria-label="Pageant Atlas">
+      <img src="img/logo.webp" alt="Official Pageant Atlas logo">
+      <span class="brand-copy"><span class="brand-name">Pageant Atlas</span><span class="brand-sub">Support &amp; Safety</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="community-standards.html">Community Standards</a>
+      <a href="account-data.html">Account &amp; Data</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-button" href="beta.html#apply">Join Beta</a>
+    </div>
+  </nav>
+</div>
+<header class="legal-hero">
+  <div class="wrap legal-hero-inner">
+    <div class="eyebrow">Pageant Atlas • Support &amp; Safety</div>
+    <h1>Terms of Use</h1>
+    <p class="lede">Proposed terms for using Pageant Atlas, including accounts, family profiles, community, pageant information and marketplace features.</p>
+    <div class="important"><strong>Draft for legal review — not in effect.</strong> This preview is not an agreement and does not replace the current Community &amp; Child Safety Standards or private beta agreements. No acceptance is requested.</div>
+    <nav class="page-nav" aria-label="Terms of Use sections"><a href="#section-1">Eligibility</a><a href="#section-2">Accounts</a><a href="#section-3">Pageants</a><a href="#section-4">Content</a><a href="#section-5">Community</a><a href="#section-6">Marketplace</a><a href="#section-9">Deletion</a><a href="#section-10">Service limitations</a><a href="#section-13">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap" id="main-content">
+<section class="card primary" aria-label="About these terms">
+<p>Pageant Atlas is operated by Big Boom Creations, an independently owned business based in Kentucky, United States. Throughout these Terms of Use, “Pageant Atlas,” “we,” “us,” and “our” refer to Big Boom Creations. These Terms of Use apply to the Pageant Atlas app, website, and related services. They are separate from our <a href="privacy.html">Privacy Policy</a>, which explains our data practices, and incorporate our <a href="community-standards.html">Community &amp; Child Safety Standards</a>.</p>
+</section>
+<section class="card" id="section-1">
+<h2>1. Agreement and eligibility</h2>
+<p>By affirmatively accepting these Terms, you agree to follow them when using the services. If you do not agree, do not use features that require acceptance. You must provide accurate information and be legally permitted to enter into the agreement. The invited private beta is limited to approved adult testers age 18 or older. Beta testers must also accept the separate applicable Beta Tester Participation Agreement and NDA; these Terms do not replace those agreements.</p>
+<p>Pageant Atlas supports adults managing family profiles. Where a future release permits minor participation, a parent or legal guardian must have the required authority to manage the child's participation, provide any required consent, and follow applicable age and safety restrictions. Minor access is available only through features and arrangements specifically enabled for their age and circumstances. Children may not bypass restrictions or independently access features for which they are ineligible. Creating a family profile does not itself authorize a child to use Community, messaging, or marketplace features independently.</p>
+</section>
+<section class="card" id="section-2">
+<h2>2. Accounts, family profiles and security</h2>
+<p>Keep account information accurate, protect your credentials, and notify us promptly if you suspect unauthorized access. Do not share credentials or use another person's account without authorization. Manage family profiles and submit information about other people only when you have the appropriate authority and permissions. Do not circumvent guardian controls, age assurance, access restrictions, privacy settings, authentication, or security tools.</p>
+<p>Private planning and family information is distinct from content you deliberately share with other users. Review the intended audience before sharing. Private messaging is not end-to-end encrypted; see the Privacy Policy for details. Do not use Pageant Atlas to collect or disclose unnecessary personal information, especially about minors.</p>
+</section>
+<section class="card" id="section-3">
+<h2>3. Pageant discovery, preparation and planning</h2>
+<p>Pageant Atlas provides discovery, organization, and preparation tools. Pageant information may come from organizers, public sources, submissions, or other sources. Details may be incomplete, inaccurate, or change. Confirm dates, deadlines, costs, eligibility, venue, rules, registration requirements, and cancellation status directly with the organizer before relying on a listing, making a payment, or traveling. Inclusion in the directory is not a guarantee of endorsement, affiliation, eligibility, or availability. Pageant Atlas is not the pageant organizer unless expressly identified as such.</p>
+<p>Preparation resources and practice tools are informational and may contain errors. They do not guarantee scores, titles, qualifications, or results. You remain responsible for your decisions, preparation, and participation.</p>
+</section>
+<section class="card" id="section-4">
+<h2>4. Your content and permissions</h2>
+<p>You retain the rights you have in content you submit. You must own that content or have the necessary rights and permission to submit and share it. You grant Pageant Atlas a nonexclusive permission to host, store, process, display, transmit, and reproduce submitted content only as reasonably necessary to provide the features you request, honor your selected visibility, protect the service, and comply with law. This permission is limited to those purposes and does not authorize public display of private family material. It continues only as needed for those purposes, including lawful retention and backup recovery as described in our Privacy Policy.</p>
+<p>Obtain appropriate consent before uploading another person's image or information, particularly a child's. Do not submit confidential information, copyrighted material, trademarks, or other protected material without authorization. Do not impersonate another person or falsely imply a relationship, credential, or endorsement.</p>
+</section>
+<section class="card" id="section-5">
+<h2>5. Community, reviews and messaging</h2>
+<p>Before creating or uploading content visible to other users, you must accept the applicable Terms and Community &amp; Child Safety Standards and meet applicable eligibility and safety requirements.</p>
+<p>You may not create, upload, request, share, or facilitate unlawful content, threats, harassment, bullying, hate, doxxing, fraud, scams, impersonation, pornography, nudity, sexual exploitation, grooming, sexualization or solicitation of minors, child sexual abuse material, trafficking, dangerous solicitation, unauthorized disclosures, or evasion of reporting, blocking, moderation, age or guardian controls. Do not use the service to harm or exploit anyone.</p>
+<p>Reviews and listings must be truthful, based on genuine experience or accurate information, and not misleading. Disclose material relationships where required. Do not manipulate reviews, ratings, or visibility.</p>
+<p>Use in-app reporting and blocking features to address concerns. We may restrict, quarantine, remove, or investigate content; limit features; suspend accounts; and take appropriate safety or legal action. See the Community &amp; Child Safety Standards for reporting and enforcement information. For immediate danger, contact emergency services.</p>
+</section>
+<section class="card" id="section-6">
+<h2>6. Vendors, marketplace and third-party transactions</h2>
+<p>Where available, vendor and marketplace features help users discover or communicate with independent providers or sellers. Unless expressly stated otherwise, Pageant Atlas is not a seller, buyer, agent, payment processor, or party to transactions between users and third parties. Independent providers are responsible for their listings, prices, qualifications, legal compliance, goods and services, fulfillment, refunds, and disputes.</p>
+<p>Confirm transaction details and seller identity before purchasing. Do not list prohibited, unsafe, illegal, fraudulent, counterfeit, or unauthorized goods or services. Do not use marketplace features to solicit minors or bypass age, guardian, or safety restrictions. Feature-specific transaction, fee, payment, or refund terms must be disclosed before any such feature is enabled.</p>
+<p>Third-party links and services have their own rules and privacy practices. A link or listing is not a guarantee of third-party conduct or quality. Any future sponsored or affiliate relationship will be identified as required by law; users may not configure unauthorized revenue or tracking links.</p>
+</section>
+<section class="card" id="section-7">
+<h2>7. Acceptable use and intellectual property</h2>
+<p>You receive a limited, personal, nonexclusive, revocable right to use the service for lawful purposes consistent with these Terms. Pageant Atlas and its licensors retain rights in the software, branding, and original materials. Do not misuse the service, interfere with its operation, distribute malware, scrape private information, evade access controls, infringe intellectual property, or misrepresent Pageant Atlas. This section does not restrict rights that applicable law protects.</p>
+</section>
+<section class="card" id="section-8">
+<h2>8. Beta availability, changes and service interruptions</h2>
+<p>During beta, features may be incomplete, change, become unavailable, or contain defects. Preserve copies of important information. We may modify or discontinue features as reasonably necessary for security, safety, maintenance, legal obligations, or product development. Where required, we will provide appropriate notice of material changes. A beta feature is not a promise of future availability.</p>
+</section>
+<section class="card" id="section-9">
+<h2>9. Suspension, ending use and account deletion</h2>
+<p>You may stop using Pageant Atlas and request deletion through the app or the <a href="account-data.html">Account &amp; Data</a> page. We may restrict or suspend access for violations, threats to safety or security, fraud, legal requirements, or misuse, and may take urgent action where necessary to protect others. Where appropriate, we may provide notice and a means to contact support about an enforcement decision. Data deletion and legitimate retention exceptions are explained in the Privacy Policy and Account &amp; Data page.</p>
+</section>
+<section class="card" id="section-10">
+<h2>10. Service limitations and applicable rights</h2>
+<p>To the extent permitted by applicable law, the service is provided on an available basis and we do not promise uninterrupted or error-free operation, the accuracy of every third-party listing, or a particular pageant or commercial outcome. Nothing in these Terms excludes rights, remedies, obligations, or liability that cannot lawfully be excluded or limited.</p>
+</section>
+<section class="card" id="section-11">
+<h2>11. Governing law</h2>
+<p>These Terms are intended to be governed by Kentucky law, subject to applicable federal law and nonwaivable consumer rights or protections in other jurisdictions.</p>
+</section>
+<section class="card" id="section-12">
+<h2>12. Changes to these Terms</h2>
+<p>We may update these Terms when the service, applicable law, or safety requirements change. We will identify the applicable version and effective date and provide notice or require renewed affirmative acceptance where appropriate. Prior acceptance will not be represented as acceptance of a materially revised version.</p>
+</section>
+<section class="card" id="section-13">
+<h2>13. Contact</h2>
+<p>For questions about these Terms or the service, contact Big Boom Creations at <a href="mailto:bigboomcreations@gmail.com">bigboomcreations@gmail.com</a> or through the <a href="contact.html">Contact &amp; Support</a> page. See our <a href="privacy.html">Privacy Policy</a> and <a href="community-standards.html">Community &amp; Child Safety Standards</a>.</p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="img/logo.webp" alt="">
+      <div><strong>Pageant Atlas</strong><span>Official support, privacy &amp; safety information</span></div>
+    </div>
+    <div class="footer-links">
+      <a href="beta.html">Private Beta</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="community-standards.html">Community Standards</a>
+      <a href="account-data.html">Account &amp; Data</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="copyright">© 2026 Pageant Atlas. Terms of Use review draft.</div>
+  </div>
+</footer>
+</body>
+</html>

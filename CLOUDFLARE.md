@@ -8,7 +8,7 @@ What the Worker does:
 - Shows `beta.html` at `/`.
 - Serves the other pages at clean addresses: `/privacy`, `/account-data`, `/community-standards`, `/contact`.
 - Redirects `www.` to the plain domain.
-- Adds the security headers. The CSP allows Supabase and Cloudflare Turnstile.
+- Adds the security headers. The CSP allows Supabase, Cloudflare Turnstile and Cloudflare Web Analytics.
 
 ## One-time setup (Cloudflare dashboard)
 1. Go to **Workers & Pages → Create → Import a repository**. Pick `BoomShockaLive/pageant-atlas-support`, production branch `main`.

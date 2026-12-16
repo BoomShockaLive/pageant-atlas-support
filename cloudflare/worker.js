@@ -11,10 +11,10 @@ const SECURITY_HEADERS = {
   'Strict-Transport-Security': 'max-age=31536000',
   'Content-Security-Policy': [
     "default-src 'self'",
-    "connect-src 'self' https://iomlvngtcsjkyjgggoxf.supabase.co https://challenges.cloudflare.com",
+    "connect-src 'self' https://iomlvngtcsjkyjgggoxf.supabase.co https://challenges.cloudflare.com https://cloudflareinsights.com",
     "img-src 'self' data:",
     "style-src 'self' 'unsafe-inline'",
-    "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com",
+    "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com",
     "frame-src https://challenges.cloudflare.com",
     "object-src 'none'",
     "base-uri 'self'",
